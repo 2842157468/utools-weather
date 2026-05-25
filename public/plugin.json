@@ -1,0 +1,19 @@
+{
+  "main": "index.html",
+  "preload": "preload/services.js",
+  "logo": "logo.png",
+  "development": {
+    "main": "http://localhost:5173"
+  },
+  "features": [
+    {
+      "code": "weather",
+      "explain": "天气预报 - 自动获取当前城市天气",
+      "cmds": [
+        "天气预报",
+        "weather",
+        "tq"
+      ]
+    }
+  ]
+}
